@@ -1,0 +1,11 @@
+.edu-card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px auto;
+  width: 70%;
+  border-radius: 10px;
+}
+
+.edu-card h3 {
+  color: #38bdf8;
+}

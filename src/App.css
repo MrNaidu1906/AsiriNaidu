@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: #020617;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.home span {
+  color: #38bdf8;
+}
+
+.skill-list span {
+  background: #1e293b;
+  padding: 10px 15px;
+  margin: 8px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.project-card,
+.edu-card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px auto;
+  width: 70%;
+  border-radius: 10px;
+}
+
+.footer {
+  background: #020617;
+  padding: 15px;
+}

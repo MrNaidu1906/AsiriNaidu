@@ -1,0 +1,12 @@
+.skill-list {
+  margin-top: 30px;
+}
+
+.skill-list span {
+  display: inline-block;
+  background: #1e293b;
+  padding: 10px 18px;
+  margin: 8px;
+  border-radius: 20px;
+  font-size: 14px;
+}
